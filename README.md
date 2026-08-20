@@ -1,1 +1,1 @@
-# GenAi-lab-exp
+# gen_ai_lab_experiments
